@@ -71,7 +71,10 @@ export default function ToursPage() {
         <button className="flex cursor-pointer h-10 w-10 items-center justify-center text-[#AFAFB4] hover:bg-gray-50">
           <span> {`<`}</span>
         </button>
-        <button className="flex cursor-pointer h-10 w-10 items-center justify-center text-[#93949D] hover:bg-gray-50">
+        <button
+          onClick={() => setCurrentPage(1)}
+          className="flex cursor-pointer h-10 w-10 items-center justify-center text-[#93949D] hover:bg-gray-50"
+        >
           1
         </button>
         <button className="flex cursor-pointer h-10 w-10 items-center justify-center rounded-lg bg-[#10A5E7] text-white">
